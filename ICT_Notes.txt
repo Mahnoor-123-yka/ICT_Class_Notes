@@ -1,0 +1,12 @@
+ICT Class Notes
+
+1. Cloud Computing:
+Cloud computing allows users to store and access data and services over the internet instead of relying only on their own computer.
+
+
+2. Data Storage:
+Data storage is the process of saving digital information so that it can be accessed and used later.
+
+
+3. Version Control:
+Version control is a system that keeps track of changes made to files over time.
